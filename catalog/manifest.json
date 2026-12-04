@@ -1,7 +1,7 @@
 {
   "$schema_version": "2.0",
-  "updated_at": "2026-12-04T18:53:59Z",
-  "index_sha8": "9be368ee",
+  "updated_at": "2026-12-04T19:02:55Z",
+  "index_sha8": "60da270d",
   "products": {
     "fuente": "12c643f2",
     "mochila": "50455f97",
@@ -16,7 +16,7 @@
     "afilador": "841ef9ca",
     "luces": "c3349742",
     "licuadora": "46cfbfcb",
-    "parasol": "1ba0ed7a",
+    "parasol": "fe42fd16",
     "arbol-navidad": "b771c207",
     "hidrolavadora": "3eb7fc0b",
     "aspiradora": "3bd5df0f"
@@ -188,6 +188,7 @@
     "p14_glass_03.jpg": "d8e10e9f",
     "p14_glass_04.jpg": "9ae42f90",
     "p14_glass_05.jpg": "206bab13",
+    "p14_glass_06.jpg": "88cad64d",
     "p14_opt_1.jpg": "8df85b32",
     "p14_opt_2.jpg": "50441453",
     "p14_opt_3.jpg": "b218bf00",

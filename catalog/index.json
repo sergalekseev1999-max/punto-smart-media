@@ -1,6 +1,6 @@
 {
   "$schema_version": "2.0",
-  "updated_at": "2026-12-04T18:53:59Z",
+  "updated_at": "2026-12-04T19:02:55Z",
   "cdn_base": "https://sergalekseev1999-max.github.io/punto-smart-media/",
   "payment_config": {
     "mode": "transfer_fork_no_cash",
@@ -1401,8 +1401,7 @@
         "upsells": [
           "384974031",
           "380210351"
-        ],
-        "nMainPhotos": 5
+        ]
       },
       "fallbackVariants": [
         [
